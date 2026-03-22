@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>防伪查询入口</title>
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body class="page page-login">
+  <main class="login-wrapper">
+    <section class="top-banner">
+      <img class="top-banner-image" src="../3.jpg" alt="顶部品牌区域">
+    </section>
+
+    <header class="hero-title">
+      <h1>登士柏西诺德</h1>
+      <h2>口腔修复产品认证系统</h2>
+    </header>
+
+    <section class="visual-strip" aria-label="产品形象图">
+      <img class="strip-photo-single" src="../1.jpg" alt="产品形象图">
+    </section>
+
+    <section class="query-block">
+      <p class="query-tip">感谢您选用登士柏西诺德公司产品，请输入义齿编号：</p>
+      <form id="query-form" class="query-form" novalidate>
+        <input
+          id="ym-code"
+          name="ymCode"
+          class="input"
+          type="text"
+          maxlength="32"
+          placeholder="义齿编号"
+          autocomplete="off"
+          required
+        >
+        <button type="submit" class="btn">确认查询</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/app.js"></script>
+</body>
+</html>
